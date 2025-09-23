@@ -12,7 +12,8 @@ import 'tab_bar.dart';
 
 void main() {
   debugPaintSizeEnabled = false;
-  runApp(TabBarWidget());
+  // The MaterialApp provides the necessary context, including Directionality.
+  runApp(const MaterialApp(home: TabBarWidget()));
 }
 
 class MyApp extends StatelessWidget {
